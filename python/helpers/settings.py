@@ -158,6 +158,8 @@ class Settings(TypedDict):
 
     update_check_enabled: bool
 
+    skills_max_loaded: int
+
 
 class PartialSettings(Settings, total=False):
     pass
@@ -599,6 +601,7 @@ def get_default_settings() -> Settings:
         secrets="",
         litellm_global_kwargs=get_default_value("litellm_global_kwargs", {}),
         update_check_enabled=get_default_value("update_check_enabled", True),
+        skills_max_loaded=get_default_value("skills_max_loaded", 5),
     )
 
 
