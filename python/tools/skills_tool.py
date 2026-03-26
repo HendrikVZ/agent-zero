@@ -135,4 +135,5 @@ class SkillsTool(Tool):
 
 
 def max_loaded_skills() -> int:
-    return 5 # TODO move to settings
+    from python.helpers.settings import get_settings
+    return get_settings()["skills_max_loaded"]
